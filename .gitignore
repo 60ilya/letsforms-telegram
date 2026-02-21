@@ -1,0 +1,62 @@
+# Виртуальное окружение
+venv/
+env/
+.env
+.venv/
+ENV/
+
+# Файлы с секретами
+.env
+.env.local
+.env.production
+.env.development
+
+# Python кэш
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Базы данных
+*.db
+*.sqlite3
+*.sqlite
+
+# Логи
+*.log
+logs/
+
+# Директории с данными
+data/
+uploads/
+downloads/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Дистрибутивы
+dist/
+build/
+*.egg-info/
+
+# Docker
+docker-compose.override.yml
+Dockerfile.local
+
+# Alembic 
+alembic/versions/
+!alembic/versions/.keep
+
+# Файлы конфигурации
+config_local.py
+local_settings.py
+
+# Бэкапы
+backup/
+*.backup
